@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FinRag.Api/FinRag.Api.csproj" />
+    <Project Path="src/FinRag.Core/FinRag.Core.csproj" />
+    <Project Path="src/FinRag.Evals/FinRag.Evals.csproj" />
+    <Project Path="src/FinRag.Ingest/FinRag.Ingest.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FinRag.Core.Tests/FinRag.Core.Tests.csproj" />
+  </Folder>
+</Solution>

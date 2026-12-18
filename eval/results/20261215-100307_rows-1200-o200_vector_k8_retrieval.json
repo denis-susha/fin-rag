@@ -1,0 +1,2743 @@
+{
+  "summary": {
+    "label": "E2 строки таблиц (Rows)",
+    "variant": "rows-1200-o200",
+    "mode": "vector",
+    "k": 8,
+    "chatModel": "-",
+    "judgeModel": "-",
+    "startedAt": "2026-12-15T10:03:07.2847059+01:00",
+    "questions": 30,
+    "retrievalQuestions": 27,
+    "hit1": 0.48148148148148145,
+    "hit3": 0.6296296296296297,
+    "hit5": 0.7407407407407407,
+    "hit10": 0.8518518518518519,
+    "mrr": 0.5879629629629629,
+    "docHit5": 0.7777777777777778,
+    "medianRetrievalMs": 30,
+    "answerScoreByType": {},
+    "hit5ByType": {
+      "fact": 0.714,
+      "reference": 0.667,
+      "notes": 1,
+      "disambiguation": 0.333
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "type": "fact",
+      "question": "Сколько стоит ежемесячное обслуживание карточки Visa Smart Gold, если она не входит в пакет решений?",
+      "sourceRecall": 0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RPR_Black.pdf",
+          "page": 5,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Gold.pdf",
+          "page": 4,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 2441
+    },
+    {
+      "id": "q02",
+      "type": "fact",
+      "question": "Какая плата за ежемесячное обслуживание карточки Visa Smart Platinum?",
+      "goldRank": 5,
+      "docRank": 5,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "RPR_Black.pdf",
+          "page": 5,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.21-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": true
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RPR_Gold.pdf",
+          "page": 4,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 97
+    },
+    {
+      "id": "q03",
+      "type": "fact",
+      "question": "Какая комиссия за снятие наличных в банкоматах банков-партнёров по карточке Mastercard Smart Digital?",
+      "goldRank": 10,
+      "docRank": 10,
+      "sourceRecall": 0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 4,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Mastercard-Smart-Digital.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": true
+        }
+      ],
+      "retrievalMs": 96
+    },
+    {
+      "id": "q04",
+      "type": "fact",
+      "question": "Сколько стоит ежемесячное обслуживание карточки Белкарт Максимум?",
+      "goldRank": 4,
+      "docRank": 4,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Belkart-Premium.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Belkart-Premium-k-bazovomu-schetu.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Belkart-Maksimum.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": true
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "8.10-Karta-_1.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 26
+    },
+    {
+      "id": "q05",
+      "type": "fact",
+      "question": "Сколько стоит перевыпуск основной карточки «Красная карта»?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Krasnaya-karta.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Mastercard-Standard_-Visa-Classic.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Belkart-Maksimum.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 31
+    },
+    {
+      "id": "q06",
+      "type": "fact",
+      "question": "Сколько стоит срочное изготовление персонализированной карточки с доставкой в отделение в Минске?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshchie-voznagrazhdeniya_kartochki.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Obshchie-voznagrazhdeniya_kartochki.pdf",
+          "page": 2,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 7,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR_Nova.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 7,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 30
+    },
+    {
+      "id": "q07",
+      "type": "fact",
+      "question": "Сколько в месяц стоит услуга «Альфа-Чек» в версии «Стандарт»?",
+      "sourceRecall": 0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 5,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 3,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR_Nova.pdf",
+          "page": 2,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 29
+    },
+    {
+      "id": "q08",
+      "type": "fact",
+      "question": "Сколько стоит справка в посольство на английском языке, если заказать её в отделении банка?",
+      "goldRank": 5,
+      "docRank": 4,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 4,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 4,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 4,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": true
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 4,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 4,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 3,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 6,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 3,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": true
+        }
+      ],
+      "retrievalMs": 31
+    },
+    {
+      "id": "q09",
+      "type": "fact",
+      "question": "Сколько стоит изменение ПИН-кода в банкомате по карточкам Visa и Mastercard?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshchie-voznagrazhdeniya_kartochki.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 4,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "RPR_Platinum.pdf",
+          "page": 4,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "8.21-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 29
+    },
+    {
+      "id": "q10",
+      "type": "fact",
+      "question": "Какое единое вознаграждение в месяц в пакете решений Smart Gold?",
+      "goldRank": 2,
+      "docRank": 2,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "RPR_Gold.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Black.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Platinum.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 46
+    },
+    {
+      "id": "q11",
+      "type": "fact",
+      "question": "Сколько в месяц стоит пакетное расширение Smart Black Family?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "RPR_Black.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "RPR_Black.pdf",
+          "page": 3,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR-Classic.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Gold.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 24
+    },
+    {
+      "id": "q12",
+      "type": "fact",
+      "question": "Какой среднедневной остаток на вкладах в белорусских рублях нужен, чтобы не платить за пакет Smart Platinum?",
+      "goldRank": 2,
+      "docRank": 2,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "RPR_Platinum.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR_Gold.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "RPR-Classic.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Black.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-A_Private.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 30
+    },
+    {
+      "id": "q13",
+      "type": "fact",
+      "question": "Сколько транзакций нужно совершить, чтобы единое вознаграждение по пакету Smart Classic не взималось?",
+      "goldRank": 2,
+      "docRank": 2,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "RPR-Classic.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RPR_Gold.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "RPR_Black.pdf",
+          "page": 3,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Black.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 38
+    },
+    {
+      "id": "q14",
+      "type": "fact",
+      "question": "Входит ли персональный менеджер в пакет решений Smart Platinum?",
+      "docRank": 4,
+      "sourceRecall": 0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RPR_Black.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "RPR_Platinum.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Gold.pdf",
+          "page": 3,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RPR_Black.pdf",
+          "page": 3,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 24
+    },
+    {
+      "id": "q15",
+      "type": "reference",
+      "question": "До какой суммы в месяц можно бесплатно снимать наличные с карточки Visa Smart Gold в BYN в банкоматах других банков в пакете Smart Gold?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 0.5,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 4,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Mastercard-Smart-Digital.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 31
+    },
+    {
+      "id": "q16",
+      "type": "reference",
+      "question": "Какая комиссия в пакете Smart Gold за снятие наличных с Visa Smart Gold в банкоматах других банков сверх установленного лимита?",
+      "goldRank": 6,
+      "docRank": 6,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "RPR_Black.pdf",
+          "page": 5,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": true
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 4,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 28
+    },
+    {
+      "id": "q17",
+      "type": "reference",
+      "question": "Сколько раз в пакете Smart Gold можно перевыпустить карточки до истечения срока действия без доплаты и сколько стоит перевыпуск сверх этого лимита?",
+      "goldRank": 3,
+      "docRank": 3,
+      "sourceRecall": 0.5,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": true
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 30
+    },
+    {
+      "id": "q18",
+      "type": "notes",
+      "question": "Что такое Пауза в пакетах решений Альфа-Банка?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 3,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "obsh_pologzeniya.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR-Classic.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": true
+        },
+        {
+          "rank": 6,
+          "doc": "RPR_Platinum.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Obshchie-voznagrazhdeniya_kartochki.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "obsh_pologzeniya.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 28
+    },
+    {
+      "id": "q19",
+      "type": "notes",
+      "question": "Взимается ли единое вознаграждение за месяц, в котором клиент подключил пакет решений после 15 числа?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 5,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-A_Private.pdf",
+          "page": 10,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "obsh_pologzeniya.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 2,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR_Nova.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 4,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 28
+    },
+    {
+      "id": "q20",
+      "type": "notes",
+      "question": "С какого момента начинает взиматься плата за обслуживание карточки «Карта 100 дней»?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 3,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Kreditnaya-kartochka-dlya-FL.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 27
+    },
+    {
+      "id": "q21",
+      "type": "notes",
+      "question": "Можно ли выпустить дополнительную карточку к «Красной карте»?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Krasnaya-karta.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "RPR_Black.pdf",
+          "page": 3,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 3,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 39
+    },
+    {
+      "id": "q22",
+      "type": "notes",
+      "question": "Как подключить пакет решений Crypto?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Crypto-Imex.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Crypto-Imex.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Crypto.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Crypto-Imex.pdf",
+          "page": 2,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 2,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 25
+    },
+    {
+      "id": "q23",
+      "type": "notes",
+      "question": "По какому телефону можно напрямую заблокировать карточку или изменить лимиты по ней?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 5,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 5,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": true
+        },
+        {
+          "rank": 4,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 9,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 29
+    },
+    {
+      "id": "q24",
+      "type": "notes",
+      "question": "Какие сроки у акции «Выгодно платить» и что получает её участник?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Usloviya-aktsii-Vygodno-platit.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Usloviya-aktsii-Vygodno-platit.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Usloviya-aktsii-Vygodno-platit.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": true
+        },
+        {
+          "rank": 7,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 3,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR_Nova.pdf",
+          "page": 2,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 39
+    },
+    {
+      "id": "q25",
+      "type": "disambiguation",
+      "question": "Сколько визитов в бизнес-лаунжи аэропортов по программе Dragon Pass положено держателю Visa Smart Signature?",
+      "goldRank": 8,
+      "docRank": 8,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Visa-A_Private-Infinite_-Visa-A_Private-Sticker-Infinite.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-A_Private.pdf",
+          "page": 10,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Visa-Smart-Signature_-Visa-Smart-Sticker-Signature.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": true
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Black.pdf",
+          "page": 2,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 28
+    },
+    {
+      "id": "q26",
+      "type": "disambiguation",
+      "question": "Чем отличается доступ в бизнес-лаунжи у карточек Visa Infinite и Visa Smart Signature?",
+      "sourceRecall": 0,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 2,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 32
+    },
+    {
+      "id": "q27",
+      "type": "disambiguation",
+      "question": "Сколько в месяц стоит обслуживание карточки Mastercard Smart World Black Edition?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "8.22-MC-Smart-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-A_Private.pdf",
+          "page": 2,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-A_Private.pdf",
+          "page": 2,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-A_Private.pdf",
+          "page": 3,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 22
+    },
+    {
+      "id": "q28",
+      "type": "no_answer",
+      "question": "Какая процентная ставка по ипотечному кредиту в Альфа-Банке?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "Kreditnaya-kartochka-dlya-FL.pdf",
+          "page": 2,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Belkart-Maksimum.pdf",
+          "page": 1,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RPR-Classic.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "RPR_Black.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 1,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 3,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 27
+    },
+    {
+      "id": "q29",
+      "type": "no_answer",
+      "question": "Сколько стоит выпуск карточки UnionPay?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR_Nova.pdf",
+          "page": 1,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Obshchie-voznagrazhdeniya_kartochki.pdf",
+          "page": 1,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-A_Private.pdf",
+          "page": 3,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 26
+    },
+    {
+      "id": "q30",
+      "type": "no_answer",
+      "question": "Какой кэшбэк начисляется по карточке Visa Smart Gold?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 6,
+          "score": 0.01639344262295082,
+          "vectorRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "RPR_Gold.pdf",
+          "page": 4,
+          "score": 0.016129032258064516,
+          "vectorRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "RPR_Black.pdf",
+          "page": 5,
+          "score": 0.015873015873015872,
+          "vectorRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.015625,
+          "vectorRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.015384615384615385,
+          "vectorRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "RPR_Platinum.pdf",
+          "page": 4,
+          "score": 0.015151515151515152,
+          "vectorRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.014925373134328358,
+          "vectorRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.014705882352941176,
+          "vectorRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.014492753623188406,
+          "vectorRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.014285714285714285,
+          "vectorRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 32
+    }
+  ]
+}
