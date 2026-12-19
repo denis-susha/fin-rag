@@ -25,6 +25,7 @@ public sealed record EvalOptions
           --only q01,q02       прогнать только эти вопросы (в EXPERIMENTS.md не пишется)
           --show-context       печатать фрагменты, попавшие в контекст
           --dump-prompt PATH   сохранить промпт (последнего вопроса прогона) в JSON
+          --questions PATH     использовать другой файл вопросов (по умолчанию eval/questions.jsonl)
         """;
 
     public required string Variant { get; init; }
@@ -36,6 +37,9 @@ public sealed record EvalOptions
     public IReadOnlySet<string>? Only { get; init; }
     public bool ShowContext { get; init; }
     public string? DumpPromptPath { get; init; }
+    public string QuestionsPath { get; init; } = DefaultQuestions;
+
+    private const string DefaultQuestions = "eval/questions.jsonl";
 
     public static CliArgs ParseArgs(string[] args) => CliArgs.Parse(args,
         flags: ["--retrieval-only", "--no-judge", "--show-context"],
@@ -43,6 +47,7 @@ public sealed record EvalOptions
         [
             "--variant", "--mode", "--k", "--chat-model", "--judge-model", "--label", "--prompt", "--fts",
             "--bm25-k1", "--bm25-b", "--header-boost", "--fts-norm", "--fts-weights", "--rrf-k", "--only", "--dump-prompt",
+            "--questions"
         ]);
 
     /// <summary>Переносит в RagOptions параметры пайплайна, заданные флагами.</summary>
@@ -79,6 +84,7 @@ public sealed record EvalOptions
             Only = args.Get("--only")?.Split(',', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries).ToHashSet(),
             ShowContext = args.Has("--show-context"),
             DumpPromptPath = args.Get("--dump-prompt"),
+            QuestionsPath = args.Get("--questions") ?? DefaultQuestions,
         };
     }
 }

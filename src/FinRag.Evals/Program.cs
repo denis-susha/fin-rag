@@ -42,7 +42,7 @@ static async Task RunAsync(CliArgs cli)
 
     var rag = host.Services.GetRequiredService<IOptions<RagOptions>>().Value;
     var options = EvalOptions.From(cli, rag);
-    var questions = LoadQuestions(options.Only);
+    var questions = LoadQuestions(options.QuestionsPath, options.Only);
     var runner = new EvalRunner(
         host.Services.GetRequiredService<HybridRetriever>(),
         host.Services.GetRequiredService<AnswerService>(),
@@ -83,10 +83,13 @@ static async Task RunAsync(CliArgs cli)
     }
 }
 
-static List<EvalQuestion> LoadQuestions(IReadOnlySet<string>? only)
+static List<EvalQuestion> LoadQuestions(string path, IReadOnlySet<string>? only)
 {
     var json = new JsonSerializerOptions { PropertyNamingPolicy = JsonNamingPolicy.SnakeCaseLower };
-    var questions = File.ReadLines(RepoPaths.Resolve("eval/questions.jsonl"))
+    var file = RepoPaths.Resolve(path);
+    if (!File.Exists(file)) throw new CliException($"--questions: нет файла {file}");
+
+    var questions = File.ReadLines(file)
         .Where(l => !string.IsNullOrWhiteSpace(l))
         .Select(l => JsonSerializer.Deserialize<EvalQuestion>(l, json)!)
         .ToList();

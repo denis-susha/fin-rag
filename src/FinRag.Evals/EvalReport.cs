@@ -63,9 +63,27 @@ public static partial class EvalReport
         await File.WriteAllTextAsync(file, JsonSerializer.Serialize(new { summary, results }, Json));
 
         var experiments = Path.Combine(dir, "EXPERIMENTS.md");
-        if (!File.Exists(experiments)) await File.WriteAllTextAsync(experiments, ExperimentsHeader);
-        await File.AppendAllTextAsync(experiments, ExperimentRow(summary, Path.GetFileName(file)));
+        var journal = File.Exists(experiments) ? await File.ReadAllTextAsync(experiments) : ExperimentsHeader;
+        await File.WriteAllTextAsync(experiments, AddRow(journal, ExperimentRow(summary, Path.GetFileName(file))));
         return file;
+    }
+
+    /// <summary>Вставляет строку в конец таблицы прогонов: после неё в журнале идут разделы, написанные вручную.</summary>
+    public static string AddRow(string journal, string row)
+    {
+        var newLine = journal.Contains("\r\n") ? "\r\n" : "\n";
+        var at = journal.IndexOf("| Дата |", StringComparison.Ordinal);
+        if (at < 0) at = journal.Length; // таблицы нет — дописываем в конец файла
+
+        while (at < journal.Length && journal[at] == '|')
+        {
+            var end = journal.IndexOf('\n', at);
+            at = end < 0 ? journal.Length : end + 1;
+        }
+
+        var before = journal[..at];
+        if (before.Length > 0 && !before.EndsWith('\n')) before += newLine;
+        return before + row + newLine + journal[at..];
     }
 
     private static string ExperimentRow(RunSummary s, string file)
@@ -77,7 +95,7 @@ public static partial class EvalReport
             Percent(s.AnswerScore), Percent(s.Correct), Percent(s.Faithful), Percent(s.CitationOk), Percent(s.KeyFactsOk),
             Percent(s.RefusalOk), Percent(s.FalseRefusals), s.MedianAnswerMs?.ToString("F0") ?? "—", $"[{file}]({file})",
         ];
-        return $"| {string.Join(" | ", cells)} | |\n"; // последняя колонка — «Вывод», заполняется вручную
+        return $"| {string.Join(" | ", cells)} | |"; // последняя колонка — «Вывод», заполняется вручную
     }
 
     private static string ByType(Dictionary<string, double> values) =>

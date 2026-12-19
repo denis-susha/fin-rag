@@ -77,7 +77,17 @@ public sealed partial class EvalRunner(HybridRetriever retriever, AnswerService 
     private static bool ContainsAll(string answer, string[] facts)
     {
         var normalized = Normalize(answer);
-        return facts.All(f => normalized.Contains(Normalize(f)));
+        foreach (var fact in facts)
+        {
+            var strFact = fact.Split("|");
+            var contains = strFact.Any(f => normalized.Contains(Normalize(f)));
+
+            if (!contains)
+            {
+                return false;
+            }
+        }
+        return true;
     }
 
     // «50 000,00» ~ «50000,00», неразрывные пробелы (входят в \s), регистр.
