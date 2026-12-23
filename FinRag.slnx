@@ -7,5 +7,6 @@
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/FinRag.Core.Tests/FinRag.Core.Tests.csproj" />
+    <Project Path="tests/FinRag.QualityTests/FinRag.QualityTests.csproj" />
   </Folder>
 </Solution>

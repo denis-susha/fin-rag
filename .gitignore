@@ -5,3 +5,4 @@ obj/
 node_modules/
 web/dist/
 .claude/settings.local.json
+eval/meai/
