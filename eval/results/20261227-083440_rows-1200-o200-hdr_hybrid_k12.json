@@ -1,0 +1,2303 @@
+{
+  "summary": {
+    "label": "E10a questions-test",
+    "variant": "rows-1200-o200-hdr",
+    "mode": "hybrid",
+    "k": 12,
+    "chatModel": "qwen2.5:7b",
+    "judgeModel": "qwen2.5:7b",
+    "startedAt": "2026-12-27T08:34:40.7915955+01:00",
+    "questions": 20,
+    "retrievalQuestions": 16,
+    "hit1": 0.6875,
+    "hit3": 0.75,
+    "hit5": 0.8125,
+    "hit10": 1,
+    "mrr": 0.7595238095238095,
+    "docHit5": 0.8125,
+    "correct": 0.65,
+    "partial": 0.1,
+    "answerScore": 0.7,
+    "faithful": 0.8,
+    "citationOk": 0.7,
+    "keyFactsOk": 0.7,
+    "refusalOk": 1,
+    "falseRefusals": 0.1875,
+    "medianRetrievalMs": 61,
+    "medianAnswerMs": 5871,
+    "answerScoreByType": {
+      "fact": 1,
+      "disambiguation": 0.5,
+      "notes": 1,
+      "no_answer": 1,
+      "reference": 0.3
+    },
+    "hit5ByType": {
+      "fact": 0.667,
+      "disambiguation": 0.8,
+      "notes": 1,
+      "reference": 0.8
+    }
+  },
+  "results": [
+    {
+      "id": "t01",
+      "type": "fact",
+      "question": "Какая комиссия для Visa Smart Sticker Classic при снятии налички в овердрафт на Белпочте?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "8.19-MC-Smart-Standard_Visa-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.03154495777446597,
+          "vectorRank": 6,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Visa-Smart-Signature_-Visa-Smart-Sticker-Signature.pdf",
+          "page": 1,
+          "score": 0.03131881575727918,
+          "vectorRank": 1,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "8.21-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.03125763125763126,
+          "vectorRank": 5,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "8.20-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.02964254577157803,
+          "vectorRank": 14,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.02964254577157803,
+          "vectorRank": 2,
+          "ftsRank": 14,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.029198635976129584,
+          "vectorRank": 9,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "8.34-MC-Smart-Standard-Crypto.pdf",
+          "page": 1,
+          "score": 0.028814262023217248,
+          "vectorRank": 7,
+          "ftsRank": 12,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Karta-AlfaCyber.pdf",
+          "page": 1,
+          "score": 0.02844551282051282,
+          "vectorRank": 4,
+          "ftsRank": 18,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.028309409888357256,
+          "vectorRank": 16,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Visa-A_Private-Infinite_-Visa-A_Private-Sticker-Infinite.pdf",
+          "page": 1,
+          "score": 0.027417840375586856,
+          "vectorRank": 15,
+          "ftsRank": 11,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 9081,
+      "answer": "BYN: 3,5% (минимум 4,50 BYN) [5], [7], [12]",
+      "answerMs": 14407,
+      "citations": [
+        5,
+        7,
+        12
+      ],
+      "citationOk": false,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует документам и содержит все ключевые факты из эталона."
+      }
+    },
+    {
+      "id": "t02",
+      "type": "disambiguation",
+      "question": "Я держатель пакета решений Nova. Сколько раз за период обслуживания можно перевыпустить карточку до истечения срока действия без доплаты и сколько стоит перевыпуск сверх лимита?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR_Nova.pdf",
+          "page": 1,
+          "score": 0.03252247488101533,
+          "vectorRank": 1,
+          "ftsRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR_Nova.pdf",
+          "page": 1,
+          "score": 0.032266458495966696,
+          "vectorRank": 3,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.031754032258064516,
+          "vectorRank": 2,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.03055037313432836,
+          "vectorRank": 4,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.03036576949620428,
+          "vectorRank": 9,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.029273504273504274,
+          "vectorRank": 5,
+          "ftsRank": 12,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.029211087420042643,
+          "vectorRank": 7,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.029083245521601686,
+          "vectorRank": 13,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.028577260665441927,
+          "vectorRank": 11,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.028484848484848484,
+          "vectorRank": 15,
+          "ftsRank": 6,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 215,
+      "answer": "Вы можете перевыпустить карточку до истечения срока действия до 2 раз в период обслуживания без доплаты [1]. Стоимость перевыпуска сверх лимита составит 15,00 BYN [1].",
+      "answerMs": 6184,
+      "citations": [
+        1
+      ],
+      "citationOk": true,
+      "keyFactsOk": false,
+      "refused": false,
+      "judge": {
+        "verdict": "partial",
+        "faithful": false,
+        "comment": "Ответ системы неверен по количеству раз перевыпуска карточек и стоимости перевыпуска сверх лимита."
+      }
+    },
+    {
+      "id": "t03",
+      "type": "notes",
+      "question": "У меня карта Visa Gold по продукту «Карта 100 дней». Сколько стоит выпуск дополнительной карточки?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.03252247488101533,
+          "vectorRank": 1,
+          "ftsRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.03252247488101533,
+          "vectorRank": 2,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.03149801587301587,
+          "vectorRank": 4,
+          "ftsRank": 3,
+          "gold": true
+        },
+        {
+          "rank": 4,
+          "doc": "8.10-Karta-_1.pdf",
+          "page": 1,
+          "score": 0.03030998851894374,
+          "vectorRank": 5,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 3,
+          "score": 0.030117753623188404,
+          "vectorRank": 9,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "8.20-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.02923602219376867,
+          "vectorRank": 6,
+          "ftsRank": 11,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Mastercard-Gold_-Visa-Gold.pdf",
+          "page": 1,
+          "score": 0.029211087420042643,
+          "vectorRank": 7,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.026742734890354787,
+          "vectorRank": 11,
+          "ftsRank": 19,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Krasnaya-karta.pdf",
+          "page": 1,
+          "score": 0.02638888888888889,
+          "vectorRank": 20,
+          "ftsRank": 12,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Mastercard-Standard_-Visa-Classic.pdf",
+          "page": 1,
+          "score": 0.02606951871657754,
+          "vectorRank": 8,
+          "ftsRank": 28,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 46,
+      "answer": "Выпуск и перевыпуск дополнительных карточек не осуществляется. [1]",
+      "answerMs": 5501,
+      "citations": [
+        1
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы верно отражает отсутствие возможности выпуска дополнительных карточек согласно документам."
+      }
+    },
+    {
+      "id": "t04",
+      "type": "fact",
+      "question": "У меня Mastercard World Black Edition, я посещал бизнес-лаунжи аэропортов 2 раза в этом году. Сколько у меня еще посещений?",
+      "goldRank": 6,
+      "docRank": 6,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.03225806451612903,
+          "vectorRank": 2,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-A_Private.pdf",
+          "page": 10,
+          "score": 0.031746031746031744,
+          "vectorRank": 3,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.031009615384615385,
+          "vectorRank": 4,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.22-MC-Smart-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.030776515151515152,
+          "vectorRank": 6,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "8.13-MC-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.030090497737556562,
+          "vectorRank": 5,
+          "ftsRank": 8,
+          "gold": true
+        },
+        {
+          "rank": 7,
+          "doc": "8.26-MS-A_Private-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.029631255487269536,
+          "vectorRank": 8,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.02943722943722944,
+          "vectorRank": 10,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.029418126757516764,
+          "vectorRank": 7,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "8.27-MC-A_Private-World-Elite.pdf",
+          "page": 1,
+          "score": 0.027783137179239824,
+          "vectorRank": 13,
+          "ftsRank": 11,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 43,
+      "answer": "У вас неограниченное количество посещений бизнес-лаунжей аэропортов по программе LoungeKey для карточки Mastercard World Black Edition. [5] [6] [10]",
+      "answerMs": 5392,
+      "citations": [
+        5,
+        6,
+        10
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует документам и эталону."
+      }
+    },
+    {
+      "id": "t05",
+      "type": "disambiguation",
+      "question": "Сколько стоит обслуживание дополнительной карточки Mastercard World к счёту в долларах США?",
+      "goldRank": 7,
+      "docRank": 7,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.03252247488101533,
+          "vectorRank": 1,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "8.10-Karta-_1.pdf",
+          "page": 1,
+          "score": 0.030621785881252923,
+          "vectorRank": 2,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "8.27-MC-A_Private-World-Elite.pdf",
+          "page": 1,
+          "score": 0.03057889822595705,
+          "vectorRank": 8,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.03015873015873016,
+          "vectorRank": 3,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.22-MC-Smart-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.02943722943722944,
+          "vectorRank": 10,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "8.13-MC-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.026860955056179775,
+          "vectorRank": 4,
+          "ftsRank": 29,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "8.23.-Mastersard-World.pdf",
+          "page": 1,
+          "score": 0.026419626007891578,
+          "vectorRank": 7,
+          "ftsRank": 27,
+          "gold": true
+        },
+        {
+          "rank": 8,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.026257459505541345,
+          "vectorRank": 9,
+          "ftsRank": 25,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "8.26-MS-A_Private-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.026013513513513515,
+          "vectorRank": 14,
+          "ftsRank": 20,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.02556818181818182,
+          "vectorRank": 6,
+          "ftsRank": 36,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 60,
+      "answer": "[7]\n\nДля дополнительной карточки Mastercard World к счёту в долларах США ежемесячное обслуживание составляет 45,00 BYN.",
+      "answerMs": 6130,
+      "citations": [
+        7
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "incorrect",
+        "faithful": false,
+        "comment": "Ответ системы неверен, так как ежемесячное обслуживание дополнительной карточки Mastercard World к счёту в долларах США составляет 45,00 BYN, а не 45,00 BYN ежемесячно."
+      }
+    },
+    {
+      "id": "t06",
+      "type": "no_answer",
+      "question": "Сколько посещений бизнес-лаунжей аэропортов в год для держателя «Карточки Героя»?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 10,
+          "score": 0.03252247488101533,
+          "vectorRank": 1,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.032266458495966696,
+          "vectorRank": 3,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.031754032258064516,
+          "vectorRank": 2,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.03125763125763126,
+          "vectorRank": 5,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.030776515151515152,
+          "vectorRank": 4,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Visa-A_Private-Infinite_-Visa-A_Private-Sticker-Infinite.pdf",
+          "page": 1,
+          "score": 0.03030998851894374,
+          "vectorRank": 7,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.029631255487269536,
+          "vectorRank": 8,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Visa-Smart-Signature_-Visa-Smart-Sticker-Signature.pdf",
+          "page": 1,
+          "score": 0.029198635976129584,
+          "vectorRank": 9,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Obshchie-voznagrazhdeniya_kartochki.pdf",
+          "page": 1,
+          "score": 0.028665028665028666,
+          "vectorRank": 6,
+          "ftsRank": 14,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "8.27-MC-A_Private-World-Elite.pdf",
+          "page": 1,
+          "score": 0.028370221327967807,
+          "vectorRank": 10,
+          "ftsRank": 11,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 58,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 4460,
+      "citations": [],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": true,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "корректный отказ"
+      }
+    },
+    {
+      "id": "t07",
+      "type": "fact",
+      "question": "Сколько бонусов начисляется по карточке Mastercard World «Суперкупилка» за покупки у партнёра и в других магазинах?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.03225806451612903,
+          "vectorRank": 2,
+          "ftsRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.030798389007344232,
+          "vectorRank": 7,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.030117753623188404,
+          "vectorRank": 9,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.028850145288501453,
+          "vectorRank": 6,
+          "ftsRank": 13,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 1,
+          "score": 0.028717948717948718,
+          "vectorRank": 15,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.027777777777777776,
+          "vectorRank": 3,
+          "ftsRank": 24,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.027526395173453996,
+          "vectorRank": 8,
+          "ftsRank": 18,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.02749719416386083,
+          "vectorRank": 21,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RPR_Gold.pdf",
+          "page": 1,
+          "score": 0.026905019862766343,
+          "vectorRank": 18,
+          "ftsRank": 11,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 41,
+      "answer": "[1] По карточке Mastercard World «Суперкупилка» начисляются бонусы следующим образом:\n- За покупки у партнера: 4% от суммы транзакций [1, пункт 8.11.5.1].\n- За покупки в других магазинах: 1% от суммы транзакций [1, пункт 8.11.5.2].",
+      "answerMs": 6710,
+      "citations": [
+        1
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует ключевым фактам в эталонном ответе и подтверждается документами."
+      }
+    },
+    {
+      "id": "t08",
+      "type": "notes",
+      "question": "Можно ли в пакете решений A-Private не платить единое вознаграждение за какой-то месяц?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 2,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.031746031746031744,
+          "vectorRank": 3,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.0315136476426799,
+          "vectorRank": 2,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.03055037313432836,
+          "vectorRank": 7,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 1,
+          "score": 0.030090497737556562,
+          "vectorRank": 5,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.028850145288501453,
+          "vectorRank": 13,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 1,
+          "score": 0.028577260665441927,
+          "vectorRank": 11,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 3,
+          "score": 0.02797067901234568,
+          "vectorRank": 4,
+          "ftsRank": 21,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.02774588595484118,
+          "vectorRank": 18,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.027526395173453996,
+          "vectorRank": 8,
+          "ftsRank": 18,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 46,
+      "answer": "Да, можно не платить единое вознаграждение за какой-то месяц. Клиент вправе указать только один месяц в календарном году, в котором он освобождается от уплаты единого вознаграждения, выбрав его самостоятельно [1].",
+      "answerMs": 6148,
+      "citations": [
+        1
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует эталону, подтверждаемый фрагментами документов."
+      }
+    },
+    {
+      "id": "t09",
+      "type": "notes",
+      "question": "Что нужно проверить перед активацией карточки, которую доставили почтой?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 1,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 1,
+          "score": 0.03225806451612903,
+          "vectorRank": 2,
+          "ftsRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.03149801587301587,
+          "vectorRank": 4,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 2,
+          "score": 0.030536130536130537,
+          "vectorRank": 6,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 3,
+          "score": 0.025003906860446946,
+          "vectorRank": 19,
+          "ftsRank": 21,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 1,
+          "score": 0.024934585193166076,
+          "vectorRank": 13,
+          "ftsRank": 29,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Informatsiya-ob-usloviyakh-isp.kartochki.pdf",
+          "page": 4,
+          "score": 0.024695121951219513,
+          "vectorRank": 20,
+          "ftsRank": 22,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 2,
+          "score": 0.023985497141263423,
+          "vectorRank": 41,
+          "ftsRank": 11,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR_Nova.pdf",
+          "page": 1,
+          "score": 0.02224694104560623,
+          "vectorRank": 33,
+          "ftsRank": 27,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Crypto.pdf",
+          "page": 1,
+          "score": 0.018991899189918993,
+          "vectorRank": 50,
+          "ftsRank": 41,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 47,
+      "answer": "1. Убедиться в целостности конверта, в который вложена карточка, и отсутствии следов его вскрытия или механического повреждения [1].\n2. Убедиться, что карточка не повреждена [1].\n3. Если почтовый ящик не обеспечивает сохранность корреспонденции, проверять наличие карточки в отделении почтовой связи в течение срока хранения, установленного для страны доставки [1].",
+      "answerMs": 7279,
+      "citations": [
+        1
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует ключевым фактам в эталоне."
+      }
+    },
+    {
+      "id": "t10",
+      "type": "reference",
+      "question": "В пакете Smart Black я уже получил 3 справки в посольство на английском языке за период обслуживания. Сколько будет стоить ещё одна, если заказать её в отделении?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 0.3333333333333333,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 4,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 4,
+          "score": 0.031746031746031744,
+          "vectorRank": 3,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 4,
+          "score": 0.0315136476426799,
+          "vectorRank": 2,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 3,
+          "score": 0.03128054740957967,
+          "vectorRank": 6,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "RPR_Black.pdf",
+          "page": 4,
+          "score": 0.03125,
+          "vectorRank": 4,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 4,
+          "score": 0.030536130536130537,
+          "vectorRank": 5,
+          "ftsRank": 6,
+          "gold": true
+        },
+        {
+          "rank": 7,
+          "doc": "RPR_Gold.pdf",
+          "page": 3,
+          "score": 0.029631255487269536,
+          "vectorRank": 8,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RPR_Platinum.pdf",
+          "page": 4,
+          "score": 0.028594771241830064,
+          "vectorRank": 12,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 6,
+          "score": 0.027650648360030512,
+          "vectorRank": 16,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.0273972602739726,
+          "vectorRank": 13,
+          "ftsRank": 13,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 59,
+      "answer": "[6] В пакете Smart Black стоимость ещё одной справки в посольство на английском языке, заказанной в отделении, будет взиматься как за каждую справку.",
+      "answerMs": 6215,
+      "citations": [
+        6
+      ],
+      "citationOk": true,
+      "keyFactsOk": false,
+      "refused": false,
+      "judge": {
+        "verdict": "incorrect",
+        "faithful": false,
+        "comment": "Ответ системы неверен, так как не учитывает скидку 50% на справки на английском языке, превышающие лимит в 3 справки."
+      }
+    },
+    {
+      "id": "t11",
+      "type": "reference",
+      "question": "Сколько стоит снять наличные с карточки Visa Platinum в банкомате Технобанка?",
+      "goldRank": 7,
+      "docRank": 7,
+      "sourceRecall": 0.5,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "8.21-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.03128054740957967,
+          "vectorRank": 2,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.030621785881252923,
+          "vectorRank": 9,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.030536130536130537,
+          "vectorRank": 6,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.21-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.029513888888888888,
+          "vectorRank": 12,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.0293236301369863,
+          "vectorRank": 4,
+          "ftsRank": 13,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Visa-Platinum.pdf",
+          "page": 1,
+          "score": 0.02886002886002886,
+          "vectorRank": 3,
+          "ftsRank": 17,
+          "gold": true
+        },
+        {
+          "rank": 8,
+          "doc": "8.10-Karta-_1.pdf",
+          "page": 1,
+          "score": 0.02854251012145749,
+          "vectorRank": 5,
+          "ftsRank": 16,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.028174603174603175,
+          "vectorRank": 10,
+          "ftsRank": 12,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RPR_Black.pdf",
+          "page": 5,
+          "score": 0.02690100430416069,
+          "vectorRank": 22,
+          "ftsRank": 8,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 65,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 5586,
+      "citations": [],
+      "citationOk": false,
+      "keyFactsOk": false,
+      "refused": true,
+      "judge": {
+        "verdict": "incorrect",
+        "faithful": true,
+        "comment": "ложный отказ: ответ есть в документах"
+      }
+    },
+    {
+      "id": "t12",
+      "type": "reference",
+      "question": "Сколько я заплачу за перевыпуск карточки Visa Classic со счётом в BYN до истечения срока действия, если закажу индивидуальный дизайн «Моя Альфа»?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Mastercard-Standard_-Visa-Classic.pdf",
+          "page": 1,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "8.19-MC-Smart-Standard_Visa-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.030017921146953404,
+          "vectorRank": 12,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Visa-A_Private-Infinite_-Visa-A_Private-Sticker-Infinite.pdf",
+          "page": 1,
+          "score": 0.028371628371628373,
+          "vectorRank": 5,
+          "ftsRank": 17,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "8.8-Unembossed.pdf",
+          "page": 1,
+          "score": 0.028083267871170464,
+          "vectorRank": 7,
+          "ftsRank": 16,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Visa-Platinum.pdf",
+          "page": 1,
+          "score": 0.027673192771084338,
+          "vectorRank": 4,
+          "ftsRank": 23,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.02736726874657909,
+          "vectorRank": 3,
+          "ftsRank": 27,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "RPR_Platinum.pdf",
+          "page": 4,
+          "score": 0.02690100430416069,
+          "vectorRank": 22,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Karta-100-dney.pdf",
+          "page": 1,
+          "score": 0.026856524873828405,
+          "vectorRank": 16,
+          "ftsRank": 13,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "8.21-Smart-Platinum.pdf",
+          "page": 1,
+          "score": 0.026846846846846847,
+          "vectorRank": 14,
+          "ftsRank": 15,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Visa-A_Private-Platinum-.pdf",
+          "page": 1,
+          "score": 0.026387470207694927,
+          "vectorRank": 6,
+          "ftsRank": 29,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 97,
+      "answer": "[1] Стоимость перевыпуска карточки Visa Classic до истечения срока действия составляет 49,99 BYN. Дополнительно за индивидуальный дизайн «Моя Альфа» нужно будет заплатить 25,00 BYN. В сумме это будет 74,99 BYN.",
+      "answerMs": 7848,
+      "citations": [
+        1
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует документам и не содержит противоречий."
+      }
+    },
+    {
+      "id": "t13",
+      "type": "reference",
+      "question": "Сколько стоит в пакете Smart Black перевыпуск на Белкарт Максимум по предложению Банка, если лимит перевыпусков уже исчерпан?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.03252247488101533,
+          "vectorRank": 1,
+          "ftsRank": 2,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 4,
+          "score": 0.032266458495966696,
+          "vectorRank": 3,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.031754032258064516,
+          "vectorRank": 2,
+          "ftsRank": 4,
+          "gold": true
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.03125763125763126,
+          "vectorRank": 5,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 3,
+          "score": 0.031009615384615385,
+          "vectorRank": 4,
+          "ftsRank": 5,
+          "gold": true
+        },
+        {
+          "rank": 6,
+          "doc": "PR-A_Private.pdf",
+          "page": 5,
+          "score": 0.028484848484848484,
+          "vectorRank": 15,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 2,
+          "score": 0.027799227799227798,
+          "vectorRank": 10,
+          "ftsRank": 14,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.02758751902587519,
+          "vectorRank": 13,
+          "ftsRank": 12,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.02758751902587519,
+          "vectorRank": 12,
+          "ftsRank": 13,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.02744360902255639,
+          "vectorRank": 16,
+          "ftsRank": 10,
+          "gold": true
+        }
+      ],
+      "retrievalMs": 72,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 4743,
+      "citations": [],
+      "citationOk": false,
+      "keyFactsOk": false,
+      "refused": true,
+      "judge": {
+        "verdict": "incorrect",
+        "faithful": true,
+        "comment": "ложный отказ: ответ есть в документах"
+      }
+    },
+    {
+      "id": "t14",
+      "type": "reference",
+      "question": "Сколько можно снять в месяц без комиссии в банкоматах других банков по Карте Nova в BYN и какая комиссия сверх этого?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 0.5,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR_Nova.pdf",
+          "page": 2,
+          "score": 0.03057889822595705,
+          "vectorRank": 3,
+          "ftsRank": 8,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "8.19-MC-Smart-Standard_Visa-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.030414746543778803,
+          "vectorRank": 10,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR_Nova.pdf",
+          "page": 2,
+          "score": 0.03009207275993712,
+          "vectorRank": 1,
+          "ftsRank": 13,
+          "gold": true
+        },
+        {
+          "rank": 4,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 2,
+          "score": 0.029273504273504274,
+          "vectorRank": 5,
+          "ftsRank": 12,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Krasnaya-karta.pdf",
+          "page": 1,
+          "score": 0.02815814850530376,
+          "vectorRank": 25,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 2,
+          "score": 0.02786377708978328,
+          "vectorRank": 8,
+          "ftsRank": 16,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "8.10-Karta-_1.pdf",
+          "page": 1,
+          "score": 0.027425373134328357,
+          "vectorRank": 7,
+          "ftsRank": 20,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 6,
+          "score": 0.027425373134328357,
+          "vectorRank": 20,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Crypto.pdf",
+          "page": 2,
+          "score": 0.026373626373626374,
+          "vectorRank": 31,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Belkart-Premium.pdf",
+          "page": 1,
+          "score": 0.025904203323558164,
+          "vectorRank": 6,
+          "ftsRank": 33,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 61,
+      "answer": "В банкоматах других банков по Карте Nova в BYN можно снять до 300,00 BYN в месяц без комиссии [5]. Свыше этого лимита комиссия составляет 3,5% (минимум 4,50 BYN) [2].",
+      "answerMs": 6409,
+      "citations": [
+        2,
+        5
+      ],
+      "citationOk": false,
+      "keyFactsOk": false,
+      "refused": false,
+      "judge": {
+        "verdict": "partial",
+        "faithful": false,
+        "comment": "Ответ частично верен, но неверно указан лимит снятия в месяц — 300 BYN вместо 500 BYN."
+      }
+    },
+    {
+      "id": "t15",
+      "type": "disambiguation",
+      "question": "Какая комиссия за снятие наличных в банкомате другого банка по кредитной «Карточке Героя»?",
+      "goldRank": 5,
+      "docRank": 5,
+      "sourceRecall": 0.5,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-Crypto-Imex.pdf",
+          "page": 1,
+          "score": 0.02967032967032967,
+          "vectorRank": 5,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 6,
+          "score": 0.029631255487269536,
+          "vectorRank": 7,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Crypto.pdf",
+          "page": 2,
+          "score": 0.029206349206349208,
+          "vectorRank": 3,
+          "ftsRank": 15,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR_Platinum.pdf",
+          "page": 3,
+          "score": 0.028612012987012988,
+          "vectorRank": 4,
+          "ftsRank": 17,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Kreditnaya-kartochka-dlya-FL.pdf",
+          "page": 1,
+          "score": 0.028021349599695006,
+          "vectorRank": 26,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Platinum.pdf",
+          "page": 3,
+          "score": 0.026500526500526502,
+          "vectorRank": 17,
+          "ftsRank": 14,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Karta-AlfaCyber.pdf",
+          "page": 1,
+          "score": 0.0261986301369863,
+          "vectorRank": 20,
+          "ftsRank": 13,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "8.10-Karta-_1.pdf",
+          "page": 1,
+          "score": 0.025932953826691967,
+          "vectorRank": 2,
+          "ftsRank": 42,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 7,
+          "score": 0.025873015873015874,
+          "vectorRank": 40,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 3,
+          "score": 0.02584921292460646,
+          "vectorRank": 25,
+          "ftsRank": 11,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 67,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 5871,
+      "citations": [],
+      "citationOk": false,
+      "keyFactsOk": false,
+      "refused": true,
+      "judge": {
+        "verdict": "incorrect",
+        "faithful": true,
+        "comment": "ложный отказ: ответ есть в документах"
+      }
+    },
+    {
+      "id": "t16",
+      "type": "disambiguation",
+      "question": "Сколько посещений залов повышенной комфортности через приложение MILEONAIR в год даёт пакет решений A-Private?",
+      "goldRank": 1,
+      "docRank": 1,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 10,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.03200204813108039,
+          "vectorRank": 3,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.03128054740957967,
+          "vectorRank": 2,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.02987736900780379,
+          "vectorRank": 5,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR-A_Private.pdf",
+          "page": 2,
+          "score": 0.029211087420042643,
+          "vectorRank": 7,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Belkart-Maksimum.pdf",
+          "page": 1,
+          "score": 0.028693528693528692,
+          "vectorRank": 18,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.02854251012145749,
+          "vectorRank": 16,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.028283227848101267,
+          "vectorRank": 4,
+          "ftsRank": 19,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Visa-A_Private-Infinite_-Visa-A_Private-Sticker-Infinite.pdf",
+          "page": 1,
+          "score": 0.027820121951219513,
+          "vectorRank": 22,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Obshch-usl-PR.pdf",
+          "page": 4,
+          "score": 0.027777777777777776,
+          "vectorRank": 12,
+          "ftsRank": 12,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 69,
+      "answer": "6 посещений в год, в том числе гостевые визиты. [2]",
+      "answerMs": 4466,
+      "citations": [
+        2
+      ],
+      "citationOk": false,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует документам и включает все ключевые факты."
+      }
+    },
+    {
+      "id": "t17",
+      "type": "disambiguation",
+      "question": "Сколько гостей держатель Mastercard A-Private World Elite может провести с собой в бизнес-лаунж по программе LoungeKey за один визит?",
+      "goldRank": 2,
+      "docRank": 2,
+      "sourceRecall": 1,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "PR-A_Private.pdf",
+          "page": 10,
+          "score": 0.03225806451612903,
+          "vectorRank": 2,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "8.27-MC-A_Private-World-Elite.pdf",
+          "page": 1,
+          "score": 0.03201844262295082,
+          "vectorRank": 4,
+          "ftsRank": 1,
+          "gold": true
+        },
+        {
+          "rank": 3,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.03201844262295082,
+          "vectorRank": 1,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "PR-A_Private.pdf",
+          "page": 9,
+          "score": 0.030798389007344232,
+          "vectorRank": 7,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.03076923076923077,
+          "vectorRank": 5,
+          "ftsRank": 5,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.03057889822595705,
+          "vectorRank": 3,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "8.26-MS-A_Private-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.030076888285843508,
+          "vectorRank": 6,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "8.22-MC-Smart-World-Black-Edition.pdf",
+          "page": 1,
+          "score": 0.029198635976129584,
+          "vectorRank": 8,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-A_Private.pdf",
+          "page": 8,
+          "score": 0.02877846790890269,
+          "vectorRank": 9,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "Visa-A_Private-Infinite_-Visa-A_Private-Sticker-Infinite.pdf",
+          "page": 1,
+          "score": 0.028484848484848484,
+          "vectorRank": 15,
+          "ftsRank": 6,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 69,
+      "answer": "Неограниченное количество визитов держателя карточки и его гостей (не более одного гостевого визита за один визит держателя карточки). [2]",
+      "answerMs": 5312,
+      "citations": [
+        2
+      ],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": false,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "Ответ системы полностью соответствует документам, указывая на неограниченное количество визитов держателя и его гостей."
+      }
+    },
+    {
+      "id": "t18",
+      "type": "no_answer",
+      "question": "Какая процентная ставка по вкладу «Альфа-Гранд»?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "RKO-9-razdel.pdf",
+          "page": 9,
+          "score": 0.03252247488101533,
+          "vectorRank": 2,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.03200204813108039,
+          "vectorRank": 3,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 5,
+          "score": 0.028790389395194696,
+          "vectorRank": 8,
+          "ftsRank": 11,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR-Classic.pdf",
+          "page": 1,
+          "score": 0.0287391216352965,
+          "vectorRank": 1,
+          "ftsRank": 21,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "PR_Smart_Digital.pdf",
+          "page": 3,
+          "score": 0.027425373134328357,
+          "vectorRank": 20,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "PR-A_Private.pdf",
+          "page": 1,
+          "score": 0.02727272727272727,
+          "vectorRank": 10,
+          "ftsRank": 17,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 1,
+          "score": 0.027056277056277056,
+          "vectorRank": 6,
+          "ftsRank": 24,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 5,
+          "score": 0.026846846846846847,
+          "vectorRank": 15,
+          "ftsRank": 14,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "PR-Smart-Black.pdf",
+          "page": 6,
+          "score": 0.026687875574407917,
+          "vectorRank": 22,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.026553280111072546,
+          "vectorRank": 7,
+          "ftsRank": 26,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 65,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 5786,
+      "citations": [],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": true,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "корректный отказ"
+      }
+    },
+    {
+      "id": "t19",
+      "type": "no_answer",
+      "question": "Сколько баллов начисляется за покупки по карточке «Карта Леста» (Mastercard World «Мир Танков»)?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.03278688524590164,
+          "vectorRank": 1,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "8.12.-Karta-Lesta-Mastercard-World.pdf",
+          "page": 1,
+          "score": 0.03225806451612903,
+          "vectorRank": 2,
+          "ftsRank": 2,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "PR-Smart-Classic.pdf",
+          "page": 2,
+          "score": 0.03036576949620428,
+          "vectorRank": 9,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "RPR_Gold.pdf",
+          "page": 1,
+          "score": 0.028577260665441927,
+          "vectorRank": 11,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "8.11.-Mastercard-World-Superkupilka.pdf",
+          "page": 1,
+          "score": 0.028484848484848484,
+          "vectorRank": 6,
+          "ftsRank": 15,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "RPR_Gold.pdf",
+          "page": 2,
+          "score": 0.02843888664784187,
+          "vectorRank": 7,
+          "ftsRank": 14,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "RPR_Black.pdf",
+          "page": 2,
+          "score": 0.02786377708978328,
+          "vectorRank": 16,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "PR-Smart-Gold.pdf",
+          "page": 1,
+          "score": 0.02749719416386083,
+          "vectorRank": 21,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Krasnaya-karta.pdf",
+          "page": 1,
+          "score": 0.027119252873563218,
+          "vectorRank": 4,
+          "ftsRank": 27,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "RPR_Black.pdf",
+          "page": 2,
+          "score": 0.02694394213381555,
+          "vectorRank": 19,
+          "ftsRank": 10,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 58,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 4810,
+      "citations": [],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": true,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "корректный отказ"
+      }
+    },
+    {
+      "id": "t20",
+      "type": "no_answer",
+      "question": "Какой максимальный лимит овердрафта можно получить по продукту «Альфа-Овердрафт»?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc": "Visa-A_Private-Platinum-.pdf",
+          "page": 1,
+          "score": 0.030834914611005692,
+          "vectorRank": 2,
+          "ftsRank": 8,
+          "gold": false
+        },
+        {
+          "rank": 2,
+          "doc": "Visa-Smart-Chameleon_-Mastercard-Smart-Chameleon.pdf",
+          "page": 1,
+          "score": 0.030117753623188404,
+          "vectorRank": 4,
+          "ftsRank": 9,
+          "gold": false
+        },
+        {
+          "rank": 3,
+          "doc": "Mastercard-Smart-Digital.pdf",
+          "page": 1,
+          "score": 0.030076888285843508,
+          "vectorRank": 6,
+          "ftsRank": 7,
+          "gold": false
+        },
+        {
+          "rank": 4,
+          "doc": "Visa-Infinite.pdf",
+          "page": 1,
+          "score": 0.02976190476190476,
+          "vectorRank": 12,
+          "ftsRank": 3,
+          "gold": false
+        },
+        {
+          "rank": 5,
+          "doc": "Belkart-Premium.pdf",
+          "page": 1,
+          "score": 0.02943722943722944,
+          "vectorRank": 10,
+          "ftsRank": 6,
+          "gold": false
+        },
+        {
+          "rank": 6,
+          "doc": "Mastercard-Gold_-Visa-Gold.pdf",
+          "page": 1,
+          "score": 0.02938045560996381,
+          "vectorRank": 17,
+          "ftsRank": 1,
+          "gold": false
+        },
+        {
+          "rank": 7,
+          "doc": "Belkart-Maksimum.pdf",
+          "page": 1,
+          "score": 0.0287391216352965,
+          "vectorRank": 1,
+          "ftsRank": 21,
+          "gold": false
+        },
+        {
+          "rank": 8,
+          "doc": "Visa-Smart-MINT_-Mastercard-Smart-MINT_-Visa-Smart-ROSE_-Mastercard-Smart-ROSE.pdf",
+          "page": 1,
+          "score": 0.028370221327967807,
+          "vectorRank": 11,
+          "ftsRank": 10,
+          "gold": false
+        },
+        {
+          "rank": 9,
+          "doc": "Visa-Platinum.pdf",
+          "page": 1,
+          "score": 0.027820121951219513,
+          "vectorRank": 22,
+          "ftsRank": 4,
+          "gold": false
+        },
+        {
+          "rank": 10,
+          "doc": "8.34-MC-Smart-Standard-Crypto.pdf",
+          "page": 1,
+          "score": 0.027402402402402402,
+          "vectorRank": 14,
+          "ftsRank": 12,
+          "gold": false
+        }
+      ],
+      "retrievalMs": 53,
+      "answer": "В документах нет ответа на этот вопрос.",
+      "answerMs": 3681,
+      "citations": [],
+      "citationOk": true,
+      "keyFactsOk": true,
+      "refused": true,
+      "judge": {
+        "verdict": "correct",
+        "faithful": true,
+        "comment": "корректный отказ"
+      }
+    }
+  ]
+}
