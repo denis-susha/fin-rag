@@ -14,6 +14,7 @@ public sealed record EvalOptions
           --no-judge           генерация без LLM-судьи
           --chat-model M       модель генерации (Rag:ChatModel)
           --judge-model M      модель судьи (Rag:JudgeModel)
+          --think true|false   рассуждения модели генерации (Rag:Think); для qwen3 — false
           --label TEXT         название эксперимента для EXPERIMENTS.md
           --prompt questionlast|questionfirstandlast
           --fts tsrank|bm25    ранжирование полнотекстовой ветки (Rag:FtsRanking)
@@ -26,6 +27,7 @@ public sealed record EvalOptions
           --show-context       печатать фрагменты, попавшие в контекст
           --dump-prompt PATH   сохранить промпт (последнего вопроса прогона) в JSON
           --questions PATH     использовать другой файл вопросов (по умолчанию eval/questions.jsonl)
+          --compare PATH PATH  сравнить прогоны между собой
         """;
 
     public required string Variant { get; init; }
@@ -45,7 +47,7 @@ public sealed record EvalOptions
         flags: ["--retrieval-only", "--no-judge", "--show-context"],
         options:
         [
-            "--variant", "--mode", "--k", "--chat-model", "--judge-model", "--label", "--prompt", "--fts",
+            "--variant", "--mode", "--k", "--chat-model", "--judge-model", "--think", "--label", "--prompt", "--fts",
             "--bm25-k1", "--bm25-b", "--header-boost", "--fts-norm", "--fts-weights", "--rrf-k", "--only", "--dump-prompt",
             "--questions"
         ]);
@@ -55,6 +57,13 @@ public sealed record EvalOptions
     {
         o.ChatModel = args.Get("--chat-model") ?? o.ChatModel;
         o.JudgeModel = args.Get("--judge-model") ?? o.JudgeModel;
+        o.Think = args.Get("--think") switch
+        {
+            null => o.Think,
+            "true" => true,
+            "false" => false,
+            var s => throw new CliException($"--think: «{s}» — нужно true или false"),
+        };
         o.PromptLayout = args.GetEnum<PromptLayout>("--prompt") ?? o.PromptLayout;
         o.FtsRanking = args.GetEnum<FtsRanking>("--fts") ?? o.FtsRanking;
         o.Bm25K1 = args.GetDouble("--bm25-k1") ?? o.Bm25K1;

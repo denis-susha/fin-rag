@@ -7,6 +7,11 @@ public sealed class RagOptions
     public string ConnectionString { get; set; } = "Host=localhost;Port=5433;Username=finrag;Password=finrag;Database=finrag";
     public string OllamaUrl { get; set; } = "http://localhost:11434";
     public string ChatModel { get; set; } = "qwen2.5:7b";
+    /// <summary>
+    /// Рассуждения модели генерации (поле think запроса Ollama). null — не передавать, как для qwen2.5;
+    /// false — выключить. qwen3 по умолчанию рассуждает: E9b дал пустой ответ и лишние отказы.
+    /// </summary>
+    public bool? Think { get; set; }
     public string EmbeddingModel { get; set; } = "bge-m3";
     public string JudgeModel { get; set; } = "qwen2.5:7b";
 

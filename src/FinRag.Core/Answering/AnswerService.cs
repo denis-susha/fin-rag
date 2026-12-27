@@ -20,7 +20,7 @@ public sealed class AnswerService(IChatClient chat, IOptions<RagOptions> options
         }
 
         var messages = PromptBuilder.BuildMessages(question, chunks, _o.PromptLayout);
-        var chatOptions = OllamaClients.ChatOptions(_o, _o.Temperature);
+        var chatOptions = OllamaClients.ChatOptions(_o, _o.Temperature, _o.Think);
         await foreach (var update in chat.GetStreamingResponseAsync(messages, chatOptions, ct))
         {
             if (!string.IsNullOrEmpty(update.Text)) yield return update.Text;

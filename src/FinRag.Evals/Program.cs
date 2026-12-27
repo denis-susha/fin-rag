@@ -18,6 +18,12 @@ if (args.Contains("--help") || args.Contains("-h"))
     return 0;
 }
 
+if (args is ["--compare", var fileA, var fileB])
+{
+    RunComparison.Print(fileA, fileB);
+    return 0;
+}
+
 try
 {
     await RunAsync(EvalOptions.ParseArgs(args));
@@ -49,9 +55,11 @@ static async Task RunAsync(CliArgs cli)
         new Judge(OllamaClients.Create(rag, rag.JudgeModel), rag),
         options);
 
+    // Режим рассуждений пишем рядом с моделью, чтобы он остался в файле прогона.
+    var chatModel = rag.Think is { } think ? $"{rag.ChatModel} think={(think ? "true" : "false")}" : rag.ChatModel;
     var startedAt = DateTimeOffset.Now;
     Console.WriteLine($"{options.Label}: {questions.Count} вопросов, variant={options.Variant}, mode={options.Mode}, k={options.K}, " +
-                      (options.RetrievalOnly ? "только поиск" : $"chat={rag.ChatModel}" + (options.UseJudge ? $", judge={rag.JudgeModel}" : "")));
+                      (options.RetrievalOnly ? "только поиск" : $"chat={chatModel}" + (options.UseJudge ? $", judge={rag.JudgeModel}" : "")));
 
     var results = new List<QuestionResult>();
     foreach (var question in questions)
@@ -69,7 +77,7 @@ static async Task RunAsync(CliArgs cli)
         EvalReport.PrintQuestion(result, withAnswer: options.Only is not null);
     }
 
-    var summary = EvalMetrics.Summarize(results, options, rag.ChatModel, rag.JudgeModel, startedAt);
+    var summary = EvalMetrics.Summarize(results, options, chatModel, rag.JudgeModel, startedAt);
     EvalReport.PrintSummary(summary);
 
     var judgeErrors = results.Count(r => r.Judge is { Failed: true });
